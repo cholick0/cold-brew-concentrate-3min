@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const recipe =
-  "100g coarse coffee + 500g cold water in a jar; steep 16h. Filter, never squeeze. Dilute 1:2 over ice.";
+  "100g breadcrumb-coarse coffee + 500g cold water (1:5) in jar; stir 10s, cover, steep 16h at 20C. Paper-filter twice, never squeeze bitter fines in. Dilute 1:2 over ice.";
 
 const dir = process.env.OUTPUT_DIR || "/output";
 mkdirSync(dir, { recursive: true });
